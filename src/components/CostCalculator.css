@@ -1,0 +1,182 @@
+.cost-calculator {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.calculator-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.calculator-header h2 {
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.calculator-header p {
+  color: #666;
+  font-size: 1.1rem;
+}
+
+.calculator-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  background: white;
+  border-radius: 10px;
+  padding: 2rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.input-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.input-group label {
+  font-weight: 600;
+  color: #333;
+}
+
+.input-group input, .input-group select {
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.results-section {
+  background: #f8f9fa;
+  border-radius: 10px;
+  padding: 2rem;
+}
+
+.results-section h3 {
+  margin-top: 0;
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+
+.cost-summary {
+  margin-bottom: 2rem;
+}
+
+.cost-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.cost-item:last-child {
+  border-bottom: none;
+}
+
+.cost-label {
+  font-weight: 500;
+  color: #555;
+}
+
+.cost-value {
+  font-weight: 600;
+  color: #333;
+}
+
+.cost-value.positive {
+  color: #4CAF50;
+}
+
+.cost-value.negative {
+  color: #F44336;
+}
+
+.cost-breakdown {
+  margin-top: 2rem;
+}
+
+.cost-breakdown h4 {
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.breakdown-chart {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.breakdown-item {
+  display: grid;
+  grid-template-columns: 1fr 2fr auto;
+  align-items: center;
+  gap: 1rem;
+}
+
+.breakdown-label {
+  font-weight: 500;
+  color: #555;
+}
+
+.breakdown-bar {
+  height: 20px;
+  background-color: #e0e0e0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.breakdown-fill {
+  height: 100%;
+  border-radius: 10px;
+}
+
+.breakdown-fill.training {
+  background-color: #8884d8;
+}
+
+.breakdown-fill.hardware {
+  background-color: #82ca9d;
+}
+
+.breakdown-fill.software {
+  background-color: #ffc658;
+}
+
+.breakdown-fill.consulting {
+  background-color: #ff7c7c;
+}
+
+.breakdown-value {
+  font-weight: 600;
+  color: #333;
+  min-width: 100px;
+  text-align: right;
+}
+
+@media (max-width: 768px) {
+  .cost-calculator {
+    padding: 1rem;
+  }
+  
+  .calculator-content {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .breakdown-item {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+  
+  .breakdown-value {
+    text-align: left;
+  }
+}
