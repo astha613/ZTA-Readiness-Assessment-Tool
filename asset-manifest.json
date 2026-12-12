@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/ZTA-Readiness-Assessment-Tool/static/css/main.77936cd9.css",
+    "main.js": "/ZTA-Readiness-Assessment-Tool/static/js/main.127162d0.js",
+    "index.html": "/ZTA-Readiness-Assessment-Tool/index.html",
+    "main.77936cd9.css.map": "/ZTA-Readiness-Assessment-Tool/static/css/main.77936cd9.css.map",
+    "main.127162d0.js.map": "/ZTA-Readiness-Assessment-Tool/static/js/main.127162d0.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.77936cd9.css",
+    "static/js/main.127162d0.js"
+  ]
+}
